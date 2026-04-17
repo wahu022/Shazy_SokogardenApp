@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardElevation="20dp"
+    app:cardCornerRadius="15dp"
+    android:padding="15dp"
+    android:layout_margin="10dp"
+    android:backgroundTint="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="20dp"
+        android:padding="10dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="centerInside"
+            android:id="@+id/product_photo"
+            android:layout_marginBottom="10dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ProductName"
+            android:textColor="#2ddc97"
+            android:textSize="24sp"
+            android:layout_marginBottom="10dp"
+            android:id="@+id/product_name"
+            android:textStyle="bold"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This is a great product with amazing features"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:layout_marginBottom="10dp"
+            android:id="@+id/product_description"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ksh 1000"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:id="@+id/product_cost"
+            android:layout_marginBottom="10dp"
+            android:textColor="#FFA500"/>
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="24dp"
+            android:backgroundTint="@color/black"
+            android:padding="15dp"
+            android:text="Purchase Now"
+            android:layout_margin="20dp"
+            android:textColor="@color/white"
+            android:id="@+id/purchase"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
+
+
